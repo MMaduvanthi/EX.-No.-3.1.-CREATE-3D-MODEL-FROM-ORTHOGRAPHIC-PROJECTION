@@ -1,5 +1,4 @@
 # EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
 
 ## AIM:
 To create a 3D model from given orthographic projection.
@@ -11,36 +10,45 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+1.  Click on new part design and select create sketch. 
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+<img width="212" height="163" alt="Screenshot 2026-11-24 143856" src="https://github.com/user-attachments/assets/2ac227da-0c38-4fbf-a462-a164bbf25d0a" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+2.  Select the top view , draw two parallel line of length 52mm with 40mm 
+between them. 
+3.  Connect one end with the ‘line’ option and draw two parallel line of length 
+41mm from with 11mm between the initial lines. And connect the two lines. 
 
-5.	Use inspect feature to measure the dimensions of sketch.
+<img width="280" height="207" alt="Screenshot 2026-11-24 142531" src="https://github.com/user-attachments/assets/3dbcf20a-5550-4af5-974e-b1715aa0e015" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+4.  Now, finish the sketch and extrude the figure to thickness 32mm. 
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+<img width="211" height="255" alt="Screenshot 2026-11-24 143634" src="https://github.com/user-attachments/assets/d754fe93-2185-4afb-a6d8-ba12c121f124" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
+5.  Select the front view and add two concentric circles of diameter 16mm and 
+32mm on both sides. 
 
-7.	Use extrude option to convert 3D model from sketch
+<img width="546" height="310" alt="Screenshot 2026-11-24 142605" src="https://github.com/user-attachments/assets/2ff85f24-4504-4263-8b40-6b79f08882b8" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
+6.  Now, trim the extra portion to make it circular. 
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+<img width="216" height="233" alt="Screenshot 2026-11-24 142715" src="https://github.com/user-attachments/assets/52f0068e-42f0-427d-9e51-031963b36c9d" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
+7.  Add a circle to the end of the figure with diameter 18mm and extrude it to 
+the length 32mm. 
+8.  Finish the sketch.
 
-## INPUT:
+<img width="155" height="92" alt="Screenshot 2026-11-24 142805" src="https://github.com/user-attachments/assets/9227729c-75c1-410d-bd41-97cad4a177f6" />
+ 
+ ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
 
 ## OUTPUT:
+
+<img width="861" height="672" alt="Screenshot 2026-12-02 082944" src="https://github.com/user-attachments/assets/cb95cee1-3879-4e0b-835b-ea2328bda523" />
+
+<img width="1015" height="712" alt="Screenshot 2026-11-29 222614" src="https://github.com/user-attachments/assets/1a8bf641-b9f0-4ecf-821a-cdb0e6004155" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
